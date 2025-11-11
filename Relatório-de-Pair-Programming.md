@@ -1,6 +1,6 @@
 ## Relatório de Pair Programming: 
 
-### Fase 1: Implementação do Sistema de Comentários
+### Fase 1: Implementação de sistemas funcionais
 
 O nosso primeiro objetivo foi aumentar o engajamento dos leitores. Para isso, implementamos um sistema de comentários do zero.
 
