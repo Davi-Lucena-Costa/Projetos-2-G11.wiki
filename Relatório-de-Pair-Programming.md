@@ -1,5 +1,5 @@
 ## Relatório de Pair Programming: 
-**Projeto: Nexus – Portal de Notícias**
+**Projeto: Nexus – Jornal do Commercio**
 
 ### Fase 1: Implementação de sistemas funcionais
 
