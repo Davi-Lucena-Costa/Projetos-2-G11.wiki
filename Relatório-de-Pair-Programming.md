@@ -47,8 +47,8 @@ Com o site no ar e estável, implementamos uma nova história focada em "acessib
 * **Ações:**
     * **`base.html`:** Adicionamos os três novos botões: `A-` (Diminuir Fonte), `A+` (Aumentar Fonte) e `◐` (Alto Contraste).
     * **`main.js`:** Escrevemos a lógica para fazer os botões alterarem o tamanho da fonte e aplicarem a classe `alto-contraste` no `body`.
-    * **`style.css`:** Adicionamos os estilos para os botões e todas as regras que definem o modo de alto contraste (fundo preto, links amarelos, etc.).
-* **Teste e Deploy:** Testamos a funcionalidade localmente e a enviamos para a produção (`git push`), que agora funcionava de primeira graças ao trabalho duro da Fase 3.
+    * **`style.css`:** Adicionamos os estilos para os botões e todas as regras que definem o modo de alto contraste.
+* **Teste e Deploy:** Testamos a funcionalidade localmente e a enviamos para a produção (`git push`), que agora funcionava de primeira graças ao esforço da Fase 3.
 
 ---
 
@@ -59,3 +59,19 @@ A fase final foi dedicada a dar "alma" e personalidade ao projeto, alinhando o d
 * **Implementação do Prototipado:** Traduzimos o protótipo de alta fidelidade criado pelas designers para código real (HTML/CSS), garantindo que espaçamentos, cores e hierarquia visual fossem respeitados pixel-perfect.
 * **Criação da Marca "Nexus":** Integramos a nova identidade da marca, batizada de "Nexus". O nome reflete o objetivo central do projeto: ser o ponto de conexão e convergência entre a informação confiável e a comunidade de leitores.
 * **Correção de Pendências:** Corrigimos bugs apontados pelo Bug Tracker e finalizamos a implementação do Rádio Jornal.
+
+---
+
+### Fase 6: Conclusão do Projeto e Aprendizados
+
+Após corrigir os últimos detalhes do site e consolidar todas as funcionalidades planejadas, concluímos oficialmente o desenvolvimento do projeto. Esta fase final representou não apenas o encerramento técnico do Nexus, mas também a consolidação de um ciclo intenso de evolução pessoal e profissional.
+
+* **Aprendizado Técnico:** Aprofundamos nossos conhecimentos em Django, desenvolvimento web, deploy em produção e boas práticas de engenharia de software.
+* **Trabalho em Equipe:** Aprendemos a colaborar de forma eficiente, dividir responsabilidades, revisar código e alinhar decisões com maturidade.
+* **Soft Skills:** Evoluímos em comunicação, organização, resiliência e tomada de decisão — habilidades essenciais no mercado de tecnologia.
+* **Métodos de Desenvolvimento:** Experimentamos na prática fluxo de versionamento, gestão de backlog, criação de histórias de usuário e integração contínua.
+* **Experiência Real de Mercado:** Vivenciamos um cenário completo de desenvolvimento profissional: desde a construção da solução, refatoração visual, debugging crítico e deploy, até a entrega final ao cliente.
+
+Finalizamos o projeto muito felizes com tudo o que aprendemos ao longo dessa jornada e orgulhosos do resultado entregue.
+
+---
